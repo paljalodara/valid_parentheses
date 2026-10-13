@@ -33,6 +33,7 @@ int main() {
     string s;
 
     cout << "Enter a string of brackets: ";
+    
     cin >> s;
 
     if (isValid(s))
